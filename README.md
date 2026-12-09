@@ -40,7 +40,7 @@ Dans un style inspiré de Discord, pensé pour la France et la Suisse.
 
 - Chaque version est **analysée par VirusTotal** (une soixantaine d'antivirus) : le lien du rapport est dans les notes de chaque version.
 - Le fichier téléchargé est vérifié par son **empreinte SHA-256**, indiquée dans les notes de version : si elle correspond, le fichier n'a pas été modifié.
-- **Tes données restent sur ton PC** (`%APPDATA%\BlueTool`). Rien n'est envoyé au développeur : voir la [politique de confidentialité](PRIVACY.md).
+- **Tes données restent sur ton PC** (`%APPDATA%\BlueTool`). Rien n'est envoyé au développeur, sauf ton pseudo et ta photo Discord si tu choisis de connecter ton compte : voir la [politique de confidentialité](PRIVACY.md).
 
 ## Mises à jour
 
