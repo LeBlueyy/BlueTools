@@ -18,13 +18,15 @@ Dans un style inspiré de Discord, pensé pour la France et la Suisse.
 - **Calendrier et rappels** : tournages, rendus et rendez-vous, avec notifications Windows.
 - **Devis et factures en 1 clic** : numérotation automatique, TVA France / Suisse, export PDF, **QR-facture suisse**, relances des impayés.
 - **Mode streaming** : floute tes infos sensibles (noms, adresses, IBAN…) pour partager ton écran sans risque.
-- **8 thèmes**, dont un dégradé personnalisé comme sur Discord, et connexion Discord facultative pour ta photo de profil.
+- **8 thèmes** (Sombre, Clair et 6 dégradés) et tes propres couleurs comme sur Discord, plus une connexion Discord facultative pour ta photo de profil.
 
 | | |
 |---|---|
 | ![Un serveur par client](docs/visuels/2-serveur-client.png) | ![Suis chaque montage](docs/visuels/4-projets.png) |
 | ![Factures françaises avec mentions légales](docs/visuels/3-factures-france.png) | ![QR-facture suisse intégrée](docs/visuels/3-qr-facture-suisse.png) |
-| ![Calendrier et rappels](docs/visuels/5-calendrier.png) | ![7 thèmes et un dégradé personnalisé](docs/visuels/6-themes.png) |
+| ![Calendrier et rappels](docs/visuels/5-calendrier.png) | ![8 thèmes et tes propres couleurs](docs/visuels/6-themes.png) |
+
+![Choisis ton ambiance : 8 thèmes](docs/visuels/7-ambiances.png)
 
 <sub>Captures réalisées avec des données de démonstration fictives.</sub>
 
