@@ -7,7 +7,7 @@ Dans un style inspiré de Discord, pensé pour la France et la Suisse.
 
 [**⬇️ Télécharger pour Windows**](https://github.com/LeBlueyy/BlueTools/releases/latest) · [Nouveautés](https://github.com/LeBlueyy/BlueTools/releases) · [Confidentialité](PRIVACY.md)
 
-![Tableau de bord de BlueTools avec le thème dégradé](docs/07-degrade.png)
+![BlueTools : ton studio, au même endroit](docs/visuels/1-studio.png)
 
 </div>
 
@@ -22,8 +22,9 @@ Dans un style inspiré de Discord, pensé pour la France et la Suisse.
 
 | | |
 |---|---|
-| ![Un client et ses projets](docs/02-client-serveur.png) | ![Facture avec QR-facture suisse](docs/03-facture-qr.png) |
-| ![Projets par catégories et tags](docs/04-projets.png) | ![Calendrier](docs/05-calendrier.png) |
+| ![Un serveur par client](docs/visuels/2-serveur-client.png) | ![Suis chaque montage](docs/visuels/4-projets.png) |
+| ![Factures françaises avec mentions légales](docs/visuels/3-factures-france.png) | ![QR-facture suisse intégrée](docs/visuels/3-qr-facture-suisse.png) |
+| ![Calendrier et rappels](docs/visuels/5-calendrier.png) | ![7 thèmes et un dégradé personnalisé](docs/visuels/6-themes.png) |
 
 <sub>Captures réalisées avec des données de démonstration fictives.</sub>
 
