@@ -1,8 +1,8 @@
-# Politique de confidentialité de BlueTool
+# Politique de confidentialité de BlueTools
 
 *Dernière mise à jour : 9 décembre 2026*
 
-BlueTool est une application de bureau Windows. **Le développeur de BlueTool ne collecte, ne reçoit et ne stocke aucune de tes données.** Il n'y a ni compte BlueTool, ni publicité, ni statistiques d'utilisation, ni pisteurs.
+BlueTools est une application de bureau Windows. **Le développeur de BlueTools ne collecte, ne reçoit et ne stocke aucune de tes données.** Il n'y a ni compte BlueTools, ni publicité, ni statistiques d'utilisation, ni pisteurs.
 
 ## Où sont tes données ?
 
@@ -10,7 +10,7 @@ Tes projets, clients, devis, factures, tâches et réglages sont enregistrés **
 
 ## Connexions internet
 
-BlueTool ne se connecte à internet que dans les cas suivants, et seulement pour la fonction concernée :
+BlueTools ne se connecte à internet que dans les cas suivants, et seulement pour la fonction concernée :
 
 | Fonction | Service contacté | Ce qui est envoyé |
 |---|---|---|
@@ -19,7 +19,7 @@ BlueTool ne se connecte à internet que dans les cas suivants, et seulement pour
 | Remplir une fiche avec un n° IDE (Suisse) | Registre IDE de l'Office fédéral de la statistique (uid-wse.admin.ch) | Le numéro ou le nom recherché |
 | Photo de profil d'un client (mode monteur vidéo) | YouTube ou TikTok | Le lien ou le pseudo de la chaîne indiquée |
 | Connexion Discord (facultative) | Discord (discord.com) | Ton autorisation, puis la lecture de ton profil public (pseudo, photo, bannière). L'accès est révoqué juste après |
-| Bouton « Envoyer un message » | Ouvre l'application ou le site Discord | Rien n'est envoyé par BlueTool |
+| Bouton « Envoyer un message » | Ouvre l'application ou le site Discord | Rien n'est envoyé par BlueTools |
 
 Ces services appliquent leurs propres politiques de confidentialité.
 
@@ -29,4 +29,4 @@ Comme tout est sur ton ordinateur, tu gardes le contrôle total : tu peux export
 
 ## Contact
 
-Pour toute question, ouvre une discussion sur https://github.com/LeBlueyy/BlueTool/issues.
+Pour toute question, ouvre une discussion sur https://github.com/LeBlueyy/BlueTools/issues.

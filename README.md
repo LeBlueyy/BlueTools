@@ -1,17 +1,17 @@
 <div align="center">
 
-# BlueTool
+# BlueTools
 
 **Projets, clients, devis et factures pour monteurs vidéo et créatifs indépendants.**
 Dans un style inspiré de Discord, pensé pour la France et la Suisse.
 
-[**⬇️ Télécharger pour Windows**](https://github.com/LeBlueyy/BlueTool/releases/latest) · [Nouveautés](https://github.com/LeBlueyy/BlueTool/releases) · [Confidentialité](PRIVACY.md)
+[**⬇️ Télécharger pour Windows**](https://github.com/LeBlueyy/BlueTools/releases/latest) · [Nouveautés](https://github.com/LeBlueyy/BlueTools/releases) · [Confidentialité](PRIVACY.md)
 
-![Tableau de bord de BlueTool avec le thème dégradé](docs/07-degrade.png)
+![Tableau de bord de BlueTools avec le thème dégradé](docs/07-degrade.png)
 
 </div>
 
-## Ce que fait BlueTool
+## Ce que fait BlueTools
 
 - **Tes clients comme des serveurs Discord** : chaque client a ses projets et ses factures comme des salons. Ceux avec un projet en cours remontent tout seuls en haut.
 - **Projets, tâches et chrono** : Kanban, catégories, tags, dates de rendu, suivi du temps passé.
@@ -29,9 +29,9 @@ Dans un style inspiré de Discord, pensé pour la France et la Suisse.
 
 ## Installer
 
-1. Télécharge `BlueTool-Setup-X.Y.Z.exe` sur la page **[Releases](https://github.com/LeBlueyy/BlueTool/releases/latest)**.
+1. Télécharge `BlueTools-Setup-X.Y.Z.exe` sur la page **[Releases](https://github.com/LeBlueyy/BlueTools/releases/latest)**.
 2. Lance le fichier. Comme l'application n'est pas encore signée, Windows peut afficher **« Windows a protégé votre ordinateur »** : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
-3. BlueTool s'installe et s'ouvre tout seul, sans droits administrateur.
+3. BlueTools s'installe et s'ouvre tout seul, sans droits administrateur.
 
 ## Est-ce que c'est sûr ?
 
@@ -41,4 +41,4 @@ Dans un style inspiré de Discord, pensé pour la France et la Suisse.
 
 ## Mises à jour
 
-BlueTool se met à jour **automatiquement**, comme Discord : la nouvelle version se télécharge en arrière-plan, puis un clic sur **« Redémarrer pour mettre à jour »** suffit. Les nouveautés de chaque version sont sur la page [Releases](https://github.com/LeBlueyy/BlueTool/releases).
+BlueTools se met à jour **automatiquement**, comme Discord : la nouvelle version se télécharge en arrière-plan, puis un clic sur **« Redémarrer pour mettre à jour »** suffit. Les nouveautés de chaque version sont sur la page [Releases](https://github.com/LeBlueyy/BlueTools/releases).
