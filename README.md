@@ -3,7 +3,7 @@
 # BlueTools
 
 **Projets, clients, devis et factures pour monteurs vidéo et créatifs indépendants.**
-Dans un style inspiré de Discord, pensé pour la France et la Suisse.
+Pensé pour la France et la Suisse.
 
 [**⬇️ Télécharger pour Windows**](https://github.com/LeBlueyy/BlueTools/releases/latest) · [Nouveautés](https://github.com/LeBlueyy/BlueTools/releases) · [Confidentialité](PRIVACY.md)
 
