@@ -8,6 +8,14 @@ BlueTools est une application de bureau Windows. **Le développeur de BlueTools 
 
 Tes projets, clients, devis, factures, tâches et réglages sont enregistrés **uniquement sur ton ordinateur**, dans le dossier `%APPDATA%\BlueTool`, avec des sauvegardes automatiques dans ce même dossier. Ils ne quittent ton PC que si tu les exportes toi-même (PDF, CSV, fichier de sauvegarde).
 
+## Synchronisation entre tes PC (facultative)
+
+Si tu actives **Synchroniser entre mes PC**, BlueTools copie tes données (avec tes devis signés, tes justificatifs d'achat et tes relevés de revenus) dans un dossier que tu choisis, en général ton **OneDrive**. C'est ton service de stockage (Microsoft, Google, Dropbox…) qui les synchronise avec tes autres PC, sous ton propre compte. La copie indique aussi le nom de ton PC et, si tu as connecté Discord, ton identifiant Discord : ça permet à un nouveau PC de te proposer de récupérer tes données quand tu connectes le même compte. Le développeur de BlueTools n'a pas accès à tes données : elles ne passent jamais par ses serveurs.
+
+Seule exception, si tu as connecté Discord : le PC qui synchronise laisse sur le serveur BlueTools, rattachée à ton compte Discord, une petite indication avec **l'adresse de ton compte OneDrive masquée** (par exemple « nar•••@gmail.com »), le nom du PC et la date. Elle sert uniquement à te dire, sur un nouveau PC connecté avec le même compte Discord, quel compte OneDrive utiliser. Seul un PC connecté avec ton compte Discord peut la lire, et elle est effacée quand tu arrêtes la synchronisation ou que tu déconnectes Discord. L'adresse complète de ton compte OneDrive reste sur ton PC (BlueTools la lit dans Windows pour te l'afficher).
+
+Pour arrêter, désactive la synchronisation : la copie reste dans ton dossier, tu peux la supprimer toi-même.
+
 ## Connexions internet
 
 BlueTools ne se connecte à internet que dans les cas suivants, et seulement pour la fonction concernée :
@@ -17,6 +25,7 @@ BlueTools ne se connecte à internet que dans les cas suivants, et seulement pou
 | Mises à jour automatiques | GitHub (github.com) | Une demande de la dernière version disponible |
 | Remplir une fiche avec un SIRET (France) | API Recherche d'entreprises de l'État (recherche-entreprises.api.gouv.fr) | Le numéro ou le nom recherché |
 | Remplir une fiche avec un n° IDE (Suisse) | Registre IDE de l'Office fédéral de la statistique (uid-wse.admin.ch) | Le numéro ou le nom recherché |
+| Cours de change (afficher tes montants dans une seule devise) | Frankfurter (api.frankfurter.dev), qui publie les cours de la Banque centrale européenne | Seulement les dates et les devises dont BlueTools a besoin (ex. « cours de l'euro depuis le 1er janvier »). Aucun montant ni aucune donnée sur toi ou tes clients |
 | Photo de profil d'un client (mode monteur vidéo) | YouTube ou TikTok | Le lien ou le pseudo de la chaîne indiquée |
 | Connexion Discord (facultative) | Discord (discord.com), puis le serveur de BlueTools (hébergé par Railway) | Ton autorisation, puis la lecture de ton profil public (pseudo, photo, bannière). Ton identifiant, ton pseudo, ta photo, la date de connexion et la version de l'app sont enregistrés dans la liste des comptes connectés. Une autorisation Discord reste chiffrée sur ton PC pour actualiser ton profil en un clic ; « Déconnecter » la révoque |
 | Bouton « Envoyer au développeur » (signaler un problème, facultatif) | Le serveur de BlueTools (hébergé par Railway) | La version de BlueTools, la version de Windows, le message d'erreur et ce que tu as écrit. Rien n'est envoyé sans ton clic |
