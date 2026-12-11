@@ -1,8 +1,8 @@
 # Politique de confidentialité de BlueTools
 
-*Dernière mise à jour : 10 décembre 2026*
+*Dernière mise à jour : 11 décembre 2026*
 
-BlueTools est une application de bureau Windows. **Le développeur de BlueTools ne collecte, ne reçoit et ne stocke aucune de tes données professionnelles** (projets, clients, devis, factures). Il n'y a ni compte BlueTools, ni publicité, ni statistiques d'utilisation, ni pisteurs. Il y a deux exceptions, toutes les deux facultatives : si tu connectes ton compte Discord, ton identifiant, ton pseudo et ta photo Discord sont transmis au développeur ; et si tu choisis de signaler un problème, le rapport que tu as relu lui est envoyé (voir plus bas).
+BlueTools est une application de bureau Windows. **Le développeur de BlueTools ne collecte, ne reçoit et ne stocke aucune de tes données professionnelles** (projets, clients, devis, factures). Il n'y a ni compte BlueTools, ni publicité, ni statistiques d'utilisation, ni pisteurs. Il y a trois exceptions, toutes facultatives : si tu connectes ton compte Discord, ton identifiant, ton pseudo et ta photo Discord sont transmis au développeur ; si tu choisis de signaler un problème, le rapport que tu as relu lui est envoyé ; et si tu envoies une carte de progression avec la commande `/progression`, elle passe brièvement par le serveur BlueTools avant d'être postée dans Discord (voir plus bas).
 
 ## Où sont tes données ?
 
@@ -29,6 +29,7 @@ BlueTools ne se connecte à internet que dans les cas suivants, et seulement pou
 | Photo de profil d'un client (mode monteur vidéo) | YouTube ou TikTok | Le lien ou le pseudo de la chaîne indiquée |
 | Connexion Discord (facultative) | Discord (discord.com), puis le serveur de BlueTools (hébergé par Railway) | Ton autorisation, puis la lecture de ton profil public (pseudo, photo, bannière). Ton identifiant, ton pseudo, ta photo, la date de connexion et la version de l'app sont enregistrés dans la liste des comptes connectés. Une autorisation Discord reste chiffrée sur ton PC pour actualiser ton profil en un clic ; « Déconnecter » la révoque |
 | Bouton « Envoyer au développeur » (signaler un problème, facultatif) | Le serveur de BlueTools (hébergé par Railway) | La version de BlueTools, la version de Windows, le message d'erreur et ce que tu as écrit. Rien n'est envoyé sans ton clic |
+| « Préparer pour Discord » (Partager la progression, facultatif) | Le serveur de BlueTools (hébergé par Railway), puis Discord | L'image de la carte de progression et le texte qui l'accompagne (voir plus bas). Rien n'est envoyé sans ton clic. « Copier l'image » et « Enregistrer en PNG » n'envoient rien |
 | Bouton « Envoyer un message » | Ouvre l'application ou le site Discord | Rien n'est envoyé par BlueTools |
 
 Ces services appliquent leurs propres politiques de confidentialité.
@@ -38,6 +39,14 @@ Ces services appliquent leurs propres politiques de confidentialité.
 Si tu connectes ton compte Discord dans BlueTools, ton identifiant Discord, ton pseudo, ta photo de profil, la date de ta première et de ta dernière connexion et la version de BlueTools sont enregistrés sur le serveur de BlueTools, hébergé par Railway. Tant que Discord est connecté, BlueTools indique à ce serveur sa version à chaque ouverture et réouverture de la fenêtre (au plus une fois toutes les 10 minutes, et toutes les 6 heures s'il reste ouvert), avec la date : le développeur sait ainsi qui a bien reçu les mises à jour. Cette liste est visible **uniquement par le développeur** : elle lui permet de te contacter sur Discord et, à l'avenir, de t'offrir des bonus dans l'app. Ton autorisation Discord reste uniquement sur ton PC, chiffrée par Windows (elle sert à actualiser ton profil sans repasser par le navigateur) : elle n'est jamais envoyée au serveur de BlueTools. Rien d'autre (projets, clients, factures…) n'est envoyé.
 
 Pour te retirer de la liste, clique sur **Déconnecter Discord** dans BlueTools : ton compte est supprimé du serveur et l'autorisation Discord est révoquée. Sans connexion Discord, rien n'est jamais envoyé.
+
+## Partager la progression avec Discord
+
+Sur une fiche projet, **Partager la progression** crée une carte image de l'avancement : le nom de ton entreprise et ton logo, le nom du projet et du client, les tâches que tu as choisi d'afficher, leurs dates et la date de rendu. **Aucun montant n'y figure.** Tu peux la copier ou l'enregistrer : dans ce cas, rien ne quitte ton PC.
+
+Si tu cliques sur **Préparer pour Discord**, la carte est envoyée au serveur de BlueTools, hébergé par Railway, avec ce qui sera écrit au-dessus dans Discord : ton mot pour le client, le nom de ton entreprise, le nombre de tâches terminées et la date de rendu. Elle est rattachée à ton compte Discord et gardée **uniquement en mémoire, jamais enregistrée sur disque**. Quand tu tapes `/progression` dans une conversation Discord, le serveur la poste dans cette conversation par l'application BlueTools, puis l'efface aussitôt. Si tu ne l'envoies pas, elle est effacée au bout de 15 minutes, ou tout de suite si tu cliques sur « Annuler l'envoi ». Une fois postée, la carte est un message Discord comme un autre : elle suit les règles de Discord et tu peux la supprimer dans la conversation.
+
+Pour utiliser `/progression`, tu ajoutes une fois l'application BlueTools à ton compte Discord. Elle peut seulement répondre à cette commande quand tu la tapes : elle ne lit pas tes messages et n'a accès à aucune autre donnée de ton compte.
 
 ## Rapports de problèmes
 
