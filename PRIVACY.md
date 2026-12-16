@@ -1,8 +1,8 @@
 # Politique de confidentialité de BlueTools
 
-*Dernière mise à jour : 11 décembre 2026*
+*Dernière mise à jour : 17 décembre 2026*
 
-BlueTools est une application de bureau Windows. **Le développeur de BlueTools ne collecte, ne reçoit et ne stocke aucune de tes données professionnelles** (projets, clients, devis, factures). Il n'y a ni compte BlueTools, ni publicité, ni statistiques d'utilisation, ni pisteurs. Il y a trois exceptions, toutes facultatives : si tu connectes ton compte Discord, ton identifiant, ton pseudo et ta photo Discord sont transmis au développeur ; si tu choisis de signaler un problème, le rapport que tu as relu lui est envoyé ; et si tu envoies une carte de progression avec la commande `/progression`, elle passe brièvement par le serveur BlueTools avant d'être postée dans Discord (voir plus bas).
+BlueTools est une application de bureau Windows. **Le développeur de BlueTools ne collecte, ne reçoit et ne stocke aucune de tes données professionnelles** (projets, clients, devis, factures). Il n'y a ni compte BlueTools, ni publicité, ni statistiques d'utilisation, ni pisteurs. Il y a trois exceptions, toutes facultatives : si tu connectes ton compte Discord, ton identifiant, ton pseudo et ta photo Discord sont transmis au développeur ; si tu choisis de signaler un problème, le rapport que tu as relu lui est envoyé ; et si tu envoies une carte de progression avec la commande `/progression`, elle passe brièvement par le serveur BlueTools avant d'être postée dans Discord (voir plus bas). Si tu connectes Cal.com ou Stripe, BlueTools échange directement avec ces services, depuis ton PC : rien ne passe par le développeur (voir plus bas).
 
 ## Où sont tes données ?
 
@@ -30,6 +30,8 @@ BlueTools ne se connecte à internet que dans les cas suivants, et seulement pou
 | Connexion Discord (facultative) | Discord (discord.com), puis le serveur de BlueTools (hébergé par Railway) | Ton autorisation, puis la lecture de ton profil public (pseudo, photo, bannière). Ton identifiant, ton pseudo, ta photo, la date de connexion et la version de l'app sont enregistrés dans la liste des comptes connectés. Une autorisation Discord reste chiffrée sur ton PC pour actualiser ton profil en un clic ; « Déconnecter » la révoque |
 | Bouton « Envoyer au développeur » (signaler un problème, facultatif) | Le serveur de BlueTools (hébergé par Railway) | La version de BlueTools, la version de Windows, le message d'erreur et ce que tu as écrit. Rien n'est envoyé sans ton clic |
 | « Préparer pour Discord » (Partager la progression, facultatif) | Le serveur de BlueTools (hébergé par Railway), puis Discord | L'image de la carte de progression et le texte qui l'accompagne (voir plus bas). Rien n'est envoyé sans ton clic. « Copier l'image » et « Enregistrer en PNG » n'envoient rien |
+| Cal.com (facultatif) | Cal.com (api.cal.com) | Ta clé API, pour lire ton profil et tes réservations (voir plus bas) |
+| Stripe (facultatif) | Stripe (api.stripe.com) | Ta clé restreinte, pour créer les liens de paiement de tes factures et lire les paiements reçus (voir plus bas) |
 | Bouton « Envoyer un message » | Ouvre l'application ou le site Discord | Rien n'est envoyé par BlueTools |
 
 Ces services appliquent leurs propres politiques de confidentialité.
@@ -47,6 +49,16 @@ Sur une fiche projet, **Partager la progression** crée une carte image de l'ava
 Si tu cliques sur **Préparer pour Discord**, la carte est envoyée au serveur de BlueTools, hébergé par Railway, avec ce qui sera écrit au-dessus dans Discord : ton mot pour le client, le nom de ton entreprise, le nombre de tâches terminées et la date de rendu. Elle est rattachée à ton compte Discord et gardée **uniquement en mémoire, jamais enregistrée sur disque**. Quand tu tapes `/progression` dans une conversation Discord, le serveur la poste dans cette conversation par l'application BlueTools, puis l'efface aussitôt. Si tu ne l'envoies pas, elle est effacée au bout de 15 minutes, ou tout de suite si tu cliques sur « Annuler l'envoi ». Une fois postée, la carte est un message Discord comme un autre : elle suit les règles de Discord et tu peux la supprimer dans la conversation.
 
 Pour utiliser `/progression`, tu ajoutes une fois l'application BlueTools à ton compte Discord. Elle peut seulement répondre à cette commande quand tu la tapes : elle ne lit pas tes messages et n'a accès à aucune autre donnée de ton compte.
+
+## Cal.com et Stripe (facultatif)
+
+Dans Paramètres → Intégrations, tu peux connecter ton compte Cal.com et ton compte Stripe en collant une clé API. **Ces clés restent uniquement sur ton PC**, chiffrées par Windows, dans le fichier `integrations.json` du dossier de données de BlueTools. Elles ne sont jamais envoyées au développeur ni copiées par la synchronisation entre tes PC : sur un autre PC, tu reconnectes tes comptes. BlueTools contacte ces services directement depuis ton PC, au démarrage puis toutes les 5 minutes tant que l'app est ouverte.
+
+**Cal.com.** BlueTools lit ton nom d'utilisateur et tes réservations : titre, date et heure, lieu ou lien de visio, nom et e-mail de la personne, ses notes, et si le call est annulé ou déplacé. Ces informations sont ajoutées à ton calendrier **sur ton PC**. Si l'e-mail ne correspond à aucun client, BlueTools peut créer sa fiche client (option que tu peux désactiver). BlueTools ne modifie rien dans ton compte Cal.com.
+
+**Stripe.** BlueTools refuse ta clé secrète et n'accepte qu'une clé restreinte, limitée aux autorisations listées dans le tuto. Quand tu exportes une facture ou copies son lien, BlueTools crée chez Stripe un lien de paiement avec : le montant, la devise, un nom (par exemple « Facture F-2026-031 · nom du client ») et le numéro du document. Il lit ensuite les paiements reçus sur ces liens : montant, date, moyen de paiement, nom et e-mail donnés par ton client, frais Stripe et remboursements, pour mettre ta facture à jour **sur ton PC**. Ton client paie sur la page de Stripe : BlueTools ne voit jamais ses données de carte ou de compte.
+
+Pour arrêter, clique sur **Déconnecter** dans Paramètres → Intégrations : la clé est effacée de ton PC. Tu peux aussi supprimer la clé dans ton compte Cal.com ou Stripe. Les calls et paiements déjà enregistrés restent dans tes données.
 
 ## Rapports de problèmes
 
